@@ -6,13 +6,16 @@
 &&   grbl.prg       dialogue GRBL (port série ou machine virtuelle), envoi, états, erreurs
 &&   travail.prg    génération du G-code (ligne, remplissage, image), cadrage, matrice
 &&   import.prg     importation SVG, DXF, images ; projets
-&&   doc/           guide d'utilisation (affiché dans l'onglet Aide)
+&&   vectorisation.prg  image ou texte → tracés (contours, ou axe central des traits)
+&&   GUIDE.md       guide d'utilisation (affiché dans l'onglet Aide)
 &&
 && Le paquet « serie » (ports série) et les fonctions dessin.préparer, toile:contours et
 && toile:rendu font partie de wdlexis+ à partir de cette version.
+&& La vectorisation (« Vectoriser… ») utilise aussi pub.vectoriser du paquet « publication »
+&& (le même que Kaléido).
 
 ui = paquet("interface")
-APP_NOM = "Laser Lexis+ 1.0"
+APP_NOM = "Laser Lexis+ 1.1.0"
 PALETTE = {"#000000", "#1d4ed8", "#dc2626", "#16a34a", "#ea580c", "#7c3aed", "#0891b2", "#be185d", "#854d0e", "#4b5563"}
 MODES = {"Ligne", "Remplissage", "Image"}
 TRAMAGES = {"jarvis", "floyd", "stucki", "atkinson", "sierra", "ordonne", "demiton", "seuil", "niveaux"}
@@ -66,6 +69,7 @@ OUTIL_BOUTON(bo, "│", nul, "")
 OUTIL_BOUTON(bo, "Image…", @IMPORTER_IMAGE, "Importer une image (PNG, JPEG, BMP, GIF) dans le calque Image")
 OUTIL_BOUTON(bo, "SVG…", @IMPORTER_SVG, "Importer un dessin vectoriel SVG (Inkscape, Illustrator…)")
 OUTIL_BOUTON(bo, "DXF…", @IMPORTER_DXF, "Importer un plan DXF (lignes, polylignes, cercles, arcs)")
+OUTIL_BOUTON(bo, "Vectoriser…", @VECTORISER, "Convertir la sélection (image, texte) en tracés pour la gravure en ligne : contours des lettres, ou traits d'un dessin")
 OUTIL_BOUTON(bo, "G-code…", @OUVRIR_GCODE, "Ouvrir un fichier G-code existant pour l'envoyer tel quel")
 OUTIL_BOUTON(bo, "Exemple", @EXEMPLE, "Dessous de verre d'exemple : découpe, marquage, texte et image")
 OUTIL_BOUTON(bo, "│", nul, "")
@@ -549,7 +553,9 @@ lpm2 = cpm2:ajouter(ui.markdown{texte = WOXCKER_TEXTE(), ajuster = vrai})
 
 && ----------------------------------------------------------------- page « Aide »
 ph = onglets:ajouterpage("Aide")
-aide = ph:ajouter(ui.markdown{fichier = "doc/GUIDE.md"})
+&& guide : à la racine du projet (dépôt), ou dans doc/ (anciennes versions)
+aide = ph:ajouter(ui.markdown{fichier = sisinon(fichier.existe(fichier.joindre(systeme.dossierprogramme(), "GUIDE.md")), ;
+                                               "GUIDE.md", "doc/GUIDE.md")})
 aide.poids = 1
 
 && ------------------------------------------------------------------- démarrage

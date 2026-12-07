@@ -89,6 +89,27 @@ Un dessin plus grand que la zone de travail est réduit pour y tenir ; il est ce
 Les dessins importés vont dans le calque choisi (ou dans le premier calque *Ligne* si le calque
 choisi est un calque Image).
 
+### Vectoriser une image ou un texte
+
+**Vectoriser…** transforme la sélection (image, texte, formes) en **tracés** que le laser suit,
+dans un calque en mode *Ligne* (le calque choisi s'il est en mode Ligne, sinon *Marquage*).
+Sans sélection, le bouton propose d'abord d'importer une image. Deux modes :
+
+| Mode | Résultat | Pour |
+| --- | --- | --- |
+| **Contours** | le bord des zones sombres (même vectorisation que Kaléido) | le **contour des lettres**, un logo, une silhouette, une découpe autour d'un dessin |
+| **Traits** | l'**axe central** des traits, gravé en un seul passage | un dessin au trait, une signature, une écriture : un trait épais donne une seule ligne au lieu de deux contours ; un texte devient une écriture « au fil » |
+
+La fenêtre montre l'analyse en noir et blanc et les tracés en rouge, avec leur nombre et la
+longueur à graver. Réglages : **Résolution** (taille d'un pixel de l'analyse, 0,1 mm conseillé),
+**Seuil** (gris au-dessous duquel un pixel fait partie d'un trait), **Lissage**, **Détail**
+(bas : supprime les taches et les petites barbules ; haut : garde les petits détails),
+**Inverser** (traits clairs sur fond sombre). **Original** : *Garder comme modèle* le range dans
+le calque « Modèles », visible mais non gravé (décochez *Graver ce calque* pour l'inverse) ;
+*Supprimer* ; ou *Garder* (gravé aussi, par exemple une image tramée et ses contours).
+Les tracés créés sont groupés : déplacez-les, redimensionnez-les, réglez vitesse, puissance et
+passes dans leur calque comme pour tout dessin.
+
 ### Projets
 
 **Enregistrer…** écrit un fichier `.laser` (JSON) qui contient le dessin (en SVG, images
@@ -311,10 +332,11 @@ intervalle, surcourse, bidirectionnel, balayage croisé, sauts des blancs, M3 / 
 d'air, tramages Jarvis / Floyd / Stucki / Atkinson / Sierra / ordonné / demi-ton / seuil /
 niveaux de gris, réglages d'image, ordre de découpe optimisé (intérieurs d'abord), aperçu et
 estimation, pause / reprise / arrêt propre, surcharges en direct, importation SVG / DXF / images /
-G-code, export G-code, projets, bibliothèque de matériaux, matrice d'essai, machine virtuelle.
+G-code, vectorisation (contours ou axe des traits), export G-code, projets, bibliothèque de matériaux, matrice d'essai, machine virtuelle.
 
-Pas encore : caméra, axe rotatif, décalage de trait (kerf) et ponts de découpe, contours
-vectoriels des lettres (les textes sont gravés pleins), vectorisation d'images, imbrication
+Vectorisation d'images et de textes : contours (lettres, logos) ou axe central des traits.
+
+Pas encore : caméra, axe rotatif, décalage de trait (kerf) et ponts de découpe, imbrication
 automatique, cycles de palpage.
 
 ## IMPORTANT

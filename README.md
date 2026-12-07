@@ -6,7 +6,7 @@
 ```
 
 [![laser](ressources/laser.png)](https://lipunila.sonaliwan.fr)
-# Laser Lexis+ 1.0 — pilotage du graveur laser Woxcker S1 (GRBL 1.1)
+# Laser Lexis+ 1.1.0 — pilotage du graveur laser Woxcker S1 (GRBL 1.1)
 
 Application Lexis+ qui dessine, prépare et pilote un graveur laser GRBL, à la manière de
 [LaserGRBL](https://lasergrbl.com/usage/user-interface/). Elle est réglée pour le **Woxcker S1** (130 × 130 mm, USB, 115200
@@ -28,9 +28,10 @@ Sous Linux, le compte doit appartenir au groupe `dialout` pour ouvrir `/dev/ttyU
 | `grbl.prg` | dialogue GRBL : connexion, envoi par comptage de caractères (tampon de 128 octets), commandes temps réel (pause, reprise, arrêt propre, surcharges, annulation de déplacement), lecture des états, erreurs et alarmes expliquées, réglages `$$` ; **machine virtuelle** GRBL (planificateur de 15 blocs, déplacements en temps réel, limites, alarmes) |
 | `travail.prg` | génération du G-code : contours (ordre intérieurs d'abord, plus proche voisin, départ au sommet le plus proche, passes), balayages de remplissage et d'image (intervalle, surcourse, bidirectionnel, croisé, sauts des blancs, puissance variable), placement (absolu ou depuis la tête), cadrage, matrice d'essai, analyse d'un G-code existant (aperçu, durée, zone) |
 | `import.prg` | projets `.laser`, importation d'images, de SVG (unités et `viewBox`), de DXF (LINE, LWPOLYLINE, POLYLINE avec renflements, CIRCLE, ARC, ELLIPSE, SPLINE) et de G-code |
+| `vectorisation.prg` | **Vectoriser…** : la sélection (image, texte, formes) devient des tracés en mode Ligne — *Contours* (bord des zones sombres, vectorisation de Kaléido : contour des lettres, logos) ou *Traits* (axe central : squelettisation de Zhang-Suen, suivi des pixels, élagage des barbules, Douglas-Peucker) |
 | `materiaux.json` | bibliothèque de départ (16 matériaux et opérations) |
 | `exemples/motif.png` | image du dessous de verre d'exemple (bouton **Exemple**) |
-| `doc/GUIDE.md` | guide d'utilisation |
+| `GUIDE.md` | guide d'utilisation (onglet Aide) |
 
 Réglages de l'utilisateur : `~/.laser_lexis.json` (profil, port, préférences) et
 `~/.laser_lexis_materiaux.json` (bibliothèque modifiée).

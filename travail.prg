@@ -640,7 +640,7 @@ fonction TR_GENERER(toile_src, calques, profil, mode_pl, wx, wy, dossier_tmp)
       finsi
       si taille(ids_texte) > 0
         && un texte dans un calque Ligne est gravé plein (contours des lettres non disponibles)
-        inserer "Calque « " + c.nom + " » : texte gravé en remplissage (intervalle 0,1 mm)." dans E.alertes
+        inserer "Calque « " + c.nom + " » : texte gravé en remplissage (intervalle 0,1 mm) ; pour graver le contour des lettres ou un trait unique : « Vectoriser… »." dans E.alertes
         locale c2 = copier(c)
         c2.intervalle = min(0.1, c.intervalle)
         c2.surcourse = 1
