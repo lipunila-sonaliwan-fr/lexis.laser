@@ -1,0 +1,181 @@
+[
+ {
+  "materiau": "Contreplaqué peuplier",
+  "epaisseur": "3 mm",
+  "operation": "Découpe",
+  "mode": "Ligne",
+  "vitesse": 150,
+  "puissance": 100,
+  "passes": 4,
+  "remarque": "Assistance d'air conseillée ; vérifier que la pièce tombe avant de bouger la planche",
+  "air": true
+ },
+ {
+  "materiau": "Contreplaqué peuplier",
+  "epaisseur": "3 mm",
+  "operation": "Gravure texte / logo",
+  "mode": "Remplissage",
+  "vitesse": 1500,
+  "puissance": 60,
+  "passes": 1,
+  "remarque": "",
+  "intervalle": 0.1
+ },
+ {
+  "materiau": "Contreplaqué peuplier",
+  "epaisseur": "3 mm",
+  "operation": "Gravure photo",
+  "mode": "Image",
+  "vitesse": 2500,
+  "puissance": 70,
+  "passes": 1,
+  "remarque": "Tramage Jarvis ; contraste +20",
+  "intervalle": 0.1,
+  "tramage": "jarvis"
+ },
+ {
+  "materiau": "Contreplaqué peuplier",
+  "epaisseur": "3 mm",
+  "operation": "Marquage de contour",
+  "mode": "Ligne",
+  "vitesse": 1000,
+  "puissance": 50,
+  "passes": 1,
+  "remarque": ""
+ },
+ {
+  "materiau": "Bois massif clair (hêtre, érable)",
+  "epaisseur": "—",
+  "operation": "Gravure profonde",
+  "mode": "Remplissage",
+  "vitesse": 800,
+  "puissance": 90,
+  "passes": 2,
+  "remarque": "",
+  "intervalle": 0.1
+ },
+ {
+  "materiau": "Bois massif clair (hêtre, érable)",
+  "epaisseur": "—",
+  "operation": "Gravure photo",
+  "mode": "Image",
+  "vitesse": 2000,
+  "puissance": 80,
+  "passes": 1,
+  "remarque": "Niveaux de gris possibles (puissance min. 10 %)",
+  "intervalle": 0.1,
+  "tramage": "jarvis"
+ },
+ {
+  "materiau": "MDF",
+  "epaisseur": "3 mm",
+  "operation": "Gravure",
+  "mode": "Remplissage",
+  "vitesse": 1500,
+  "puissance": 70,
+  "passes": 1,
+  "remarque": "Fumée abondante : bien aérer",
+  "intervalle": 0.1
+ },
+ {
+  "materiau": "Carton gris",
+  "epaisseur": "1,5 mm",
+  "operation": "Découpe",
+  "mode": "Ligne",
+  "vitesse": 400,
+  "puissance": 100,
+  "passes": 2,
+  "remarque": "",
+  "air": true
+ },
+ {
+  "materiau": "Papier 160 g",
+  "epaisseur": "—",
+  "operation": "Découpe",
+  "mode": "Ligne",
+  "vitesse": 1200,
+  "puissance": 60,
+  "passes": 1,
+  "remarque": "Maintenir la feuille à plat (aimants, ruban)",
+  "air": true
+ },
+ {
+  "materiau": "Cuir végétal",
+  "epaisseur": "2 mm",
+  "operation": "Gravure",
+  "mode": "Remplissage",
+  "vitesse": 2000,
+  "puissance": 50,
+  "passes": 1,
+  "remarque": "Faire un essai sur une chute",
+  "intervalle": 0.1
+ },
+ {
+  "materiau": "Liège",
+  "epaisseur": "3 mm",
+  "operation": "Gravure",
+  "mode": "Remplissage",
+  "vitesse": 2500,
+  "puissance": 40,
+  "passes": 1,
+  "remarque": "Très sensible : commencer bas",
+  "intervalle": 0.12
+ },
+ {
+  "materiau": "Ardoise",
+  "epaisseur": "—",
+  "operation": "Gravure",
+  "mode": "Image",
+  "vitesse": 1500,
+  "puissance": 90,
+  "passes": 1,
+  "remarque": "Tramage Atkinson, inverser l'image si besoin",
+  "intervalle": 0.1,
+  "tramage": "atkinson"
+ },
+ {
+  "materiau": "Aluminium anodisé (noir)",
+  "epaisseur": "—",
+  "operation": "Marquage",
+  "mode": "Remplissage",
+  "vitesse": 1000,
+  "puissance": 100,
+  "passes": 1,
+  "remarque": "Retire la couche colorée : marque blanche",
+  "intervalle": 0.08
+ },
+ {
+  "materiau": "Acier inoxydable (avec spray de marquage)",
+  "epaisseur": "—",
+  "operation": "Marquage",
+  "mode": "Remplissage",
+  "vitesse": 400,
+  "puissance": 100,
+  "passes": 1,
+  "remarque": "Nécessite un produit de marquage ; sans lui, rien ne marque",
+  "intervalle": 0.08
+ },
+ {
+  "materiau": "Acrylique opaque (noir)",
+  "epaisseur": "—",
+  "operation": "Gravure",
+  "mode": "Remplissage",
+  "vitesse": 1000,
+  "puissance": 80,
+  "passes": 1,
+  "remarque": "Acrylique transparent : non gravable au laser bleu",
+  "intervalle": 0.1
+ },
+ {
+  "materiau": "Tissu coton / jean",
+  "epaisseur": "—",
+  "operation": "Gravure",
+  "mode": "Image",
+  "vitesse": 3000,
+  "puissance": 30,
+  "passes": 1,
+  "remarque": "Tester d'abord : brûle vite",
+  "intervalle": 0.15,
+  "tramage": "jarvis"
+ }
+]
