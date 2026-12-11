@@ -1,9 +1,10 @@
 ```
-   _._
- o|- -|o This file is licensed under CC BY-NC-SA 4.0 international license.
-  ( l )  To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/
-    =    Author: jean-marc "jihem" quere 2026
+   _._   
+ o|- -|o This project is licensed under CC BY-NC-SA 4.0 international license.
+  ( l )  http://sonaliwan.fr - SIRET 13033319800013
+    =    Author: jean-marc "jihem" quere 2026          
 ```
+> L'usage commercial n'est pas couvert par cette licence, contactez **metalab (at) sonaliwan.fr**.
 
 [![laser](ressources/laser.png)](https://lipunila.sonaliwan.fr)
 # Laser Lexis+ 1.1.0 — pilotage du graveur laser Woxcker S1 (GRBL 1.1)
